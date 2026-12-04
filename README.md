@@ -5,7 +5,7 @@
 > Ghadi Nehme<sup>1</sup>, Faez Ahmed<sup>1</sup> <br>
 > <sup>1</sup>Massachusetts Institute of Technology
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://arxiv.org/pdf/2610.03799) [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://ghadinehme.com/stepcad.github.io/) [![Video](https://img.shields.io/badge/Video-YouTube-red?logo=youtube)](https://www.youtube.com/watch?v=AdfTSnQpQqs) [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-StepCAD-yellow)](https://huggingface.co/DeCoDELab/StepCAD) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ARCADE-orange)](https://huggingface.co/datasets/DeCoDELab/ARCADE)
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b44ce.svg)](https://ghadinehme.com/stepcad.github.io/) [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://arxiv.org/pdf/2610.03799) [![HF Paper](https://img.shields.io/badge/%F0%9F%A4%97%20Paper-Hugging%20Face-yellow)](https://huggingface.co/papers/2610.03799) [![Project Page](https://img.shields.io/badge/Project-Website-green)](https://ghadinehme.com/stepcad.github.io/) [![Video](https://img.shields.io/badge/Video-YouTube-red?logo=youtube)](https://www.youtube.com/watch?v=AdfTSnQpQqs) [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-StepCAD-yellow)](https://huggingface.co/DeCoDELab/StepCAD) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-ARCADE-orange)](https://huggingface.co/datasets/DeCoDELab/ARCADE)
 
 </div>
 
@@ -109,6 +109,19 @@ python infer.py --input part.stl --out out/   # or a directory of meshes
 
 ---
 
+## More from this line of work
+
+| Project | Links |
+|---|---|
+| 🤖 **[RoboBuilder](https://github.com/ghadinehme/RoboBuilder)**: coding agents design robots that are built and tested in the real world | [project page](https://ghadinehme.com/robobuilder.github.io/) |
+| 🎬 **[VideoCAD](https://github.com/ghadinehme/VideoCAD)** (NeurIPS 2025): learning CAD UI interactions from 41K+ videos | [project page](https://ghadinehme.com/videocad.github.io/) |
+| 🔧 **[CADFit](https://github.com/ghadinehme/CADFit)** (ICML 2026): precise mesh → CAD with hybrid optimization | [project page](https://ghadinehme.com/cadfit.github.io/) |
+| 🚗 **[LAMP](https://github.com/ghadinehme/LAMP)** (ICML 2026): parameter-controlled 3D generation from few examples | [project page](https://ghadinehme.com/lamp.github.io/) |
+
+Follow updates: [ghadinehme.com](https://ghadinehme.com) · [X @GhadiNehme123](https://x.com/GhadiNehme123) · [LinkedIn](https://www.linkedin.com/in/ghadi-nehme/)
+
+---
+
 ## Citation
 
 If you find our work helpful, please consider citing:
@@ -117,7 +130,8 @@ If you find our work helpful, please consider citing:
 @article{nehme2026stepcad,
   title={StepCAD: Mesh-to-CAD Code Generation via LLM Policy and Geometry-Guided Search},
   author={Nehme, Ghadi and Ahmed, Faez},
-  journal={arXiv preprint arXiv:2610.03799},
+  journal={Advances in Neural Information Processing Systems},
+  volume={39},
   year={2026}
 }
 ```
